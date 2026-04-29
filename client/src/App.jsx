@@ -36,7 +36,9 @@ function App() {
 
     try {
       // 🆕 Build URL with date filter
-      let url = `/attendance/${username}`;
+      const BASE_URL = "attendancedashboard-production.up.railway.app"; // your backend URL
+
+let url = `${BASE_URL}/attendance/${username}`;
 
       if (fromDate && toDate) {
         url += `?from=${fromDate}&to=${toDate}`;
