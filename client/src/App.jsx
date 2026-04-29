@@ -36,7 +36,7 @@ function App() {
 
     try {
       // 🆕 Build URL with date filter
-      const BASE_URL = "https://attendancedashboard-production.up.railway.app"; // your backend URL
+      const BASE_URL = "https://attendance-dashboard-npdm.onrender.com"; // your backend URL
 
 let url = `${BASE_URL}/attendance/${username}`;
 
