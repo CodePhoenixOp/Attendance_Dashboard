@@ -8,7 +8,7 @@ app.use(cors());
 app.use(express.json());
 
 // 🔗 MongoDB Connection
-mongoose.connect("mongodb+srv://MadPhoenixOp:mongodb01032004@cluster0.4puabr0.mongodb.net/")
+mongoose.connect("Type ypur MongoDB cluster url here")
   .then(() => console.log("MongoDB Connected"))
   .catch(err => console.log("MongoDB Error:", err));
 
